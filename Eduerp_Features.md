@@ -10,4 +10,4 @@ Example:
 
     1  Teacher create course for the subject.
 
-https://ibb.co/B4QZJHX
+<a href="https://ibb.co/B4QZJHX"><img src="https://i.ibb.co/TK78GDV/f1.png" alt="f1" border="0"></a>
