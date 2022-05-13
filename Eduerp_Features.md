@@ -39,7 +39,7 @@ Example:
 1) Accountant check fees register for the student.
 2) All the fees records with paid lable.
 
-<a href="https://ibb.co/8YdDf6j"><img src="https://i.ibb.co/NTm6JZL/f5.png" alt="f5" border="0"></a><br /><a target='_blank' href='https://500pxdownload.com/'>instagram pic grabber</a><br />
+<a href="https://ibb.co/8YdDf6j"><img src="https://i.ibb.co/NTm6JZL/f5.png" alt="f5" border="0"></a><br /><a target='_blank' href='https://500pxdownload.com/'>
 
 
 3) Accountant print the exam receipt through the print button.
@@ -62,7 +62,7 @@ Features 3:
 
 Example:
 
-1. School management department send message to notify parents about the fees dues.
+1) School management department send message to notify parents about the fees dues.
 
 <a href="https://ibb.co/FYB2cFX"><img src="https://i.ibb.co/fNCfZs9/f8.png" alt="f8" border="0"></a><br /><a target='_blank' href='https://500pxdownload.com/'>
 
@@ -126,32 +126,24 @@ bill.
 <a href="https://ibb.co/FWW8H26"><img src="https://i.ibb.co/6ZZDXzY/f14.png" alt="f14" border="0"></a>
 
 
-Features 7:
+
+ Features 7:
 
 **Visitors management:**
 
-    • visitors details can be recorder, visitor pass created as per the details provided by the visitor. Visiting hours can be defined, It also provide security to the school campus.
+    • visitors details can be recorder, visitor pass created as per the details provided by the visitor. 
+      Visiting hours can be defined, It also provide security to the school campus.
 
 
-	Example:
+Example:
 	
-	1. Campus visiting card provided to the visitor by school management system.
- Features 7:
-
-	Visitors management:
-
-    • visitors details can be recorder, visitor pass created as per the details provided by the visitor. Visiting hours can be defined, It also provide security to the school campus.
-
-
-	Example:
-	
-	1. Campus visiting card provided to the visitor by school management system.
+1) Campus visiting card provided to the visitor by school management system.
 
 
  <a href="https://imgbb.com/"><img src="https://i.ibb.co/h8d6gWP/visitor1.png" alt="visitor1" border="0"></a>
 
 
-2.  Visitors history recorded with proper check in and check out time and purpose.
+2)  Visitors history recorded with proper check in and check out time and purpose.
 
 
 <a href="https://ibb.co/LxTwBsM"><img src="https://i.ibb.co/wSnH82T/f16.png" alt="f16" border="0"></a>
