@@ -8,19 +8,19 @@ Features 1:
 
 Example:
 
-    1) Teacher create course for the subject.
+1) Teacher create course for the subject.
 
 <a href="https://ibb.co/B4QZJHX"><img src="https://i.ibb.co/TK78GDV/f1.png" alt="f1" border="0"></a>
 
 
 
-    2) Content of the course defines the planning for the entire year. Time hours defines the total hours required for the particular topic.
-    3) Teacher adds the document for the particular topic.
+2) Content of the course defines the planning for the entire year. Time hours defines the total hours required for the particular topic.
+3) Teacher adds the document for the particular topic.
 
 <a href="https://ibb.co/fYPTx63"><img src="https://i.ibb.co/ns5KLdX/f2.png" alt="f2" border="0"></a>
 
 
-    4) Students/parents prints the course with topics in the xls format.
+4) Students/parents prints the course with topics in the xls format.
 
 <a href="https://ibb.co/NZkR7Cw"><img src="https://i.ibb.co/Bq7kw38/f3.png" alt="f3" border="0"></a><br /><a target='_blank' href='https://500pxdownload.com/'>
 
