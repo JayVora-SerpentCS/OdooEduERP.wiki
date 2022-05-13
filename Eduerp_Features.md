@@ -182,9 +182,9 @@ Features 9:
 **Admission enquiries management:**
 
 
-    • New admission inquires managed at one place, all inquiries data saved online in the created form view, provide update 
-      about the admission to the parents through email, Text messages. Inquiries convert in the admission and view the 
-      ratio of admission through the graph view.
+    • New admission inquires managed at one place, all inquiries data saved online in the created form view, provide 
+      update about the admission to the parents through email, Text messages. Inquiries convert in the admission 
+      and view the ratio of admission through the graph view.
 
 1) Admission representative create the enquiry form for the online enquiries. 
 
